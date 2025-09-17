@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornada Financeira — Eduque com Jogo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">Jornada Financeira</div>
+            <nav>
+                <ul>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#para-escolas">Para Escolas</a></li>
+                    <li><a href="#para-familias">Para Famílias</a></li>
+                    <li><a href="#bncc">BNCC</a></li>
+                    <li><a href="#contato" class="btn">Entre em Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>O jogo que prepara seu filho para a vida real.</h1>
+            <p>Uma plataforma gamificada de educação financeira alinhada à BNCC, para alunos de 6 a 17 anos.</p>
+            <div class="hero-buttons">
+                <a href="#para-escolas" class="btn btn-primary">Escolas: Solicite uma demonstração</a>
+                <a href="#para-familias" class="btn btn-secondary">Famílias: Baixe grátis agora</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/600x400?text=Avatar+Jogando" alt="Criança jogando Jornada Financeira">
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section id="como-funciona" class="section">
+        <div class="container">
+            <h2>Como Funciona?</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Crie um Avatar</h3>
+                    <p>Seu filho personaliza seu personagem e entra no mundo da Jornada Financeira.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Receba uma Mesada Virtual</h3>
+                    <p>Aprenda a gerenciar renda, poupar e gastar com consciência.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Defina Metas</h3>
+                    <p>Comprar uma bicicleta, um celular... sonhos viram objetivos financeiros!</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Invista e Empreenda</h3>
+                    <p>Opções simples de investimento e até abra seu negócio virtual!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Para Escolas -->
+    <section id="para-escolas" class="section bg-light">
+        <div class="container">
+            <h2>Para Escolas</h2>
+            <p>Transforme a educação financeira em uma experiência envolvente e alinhada à BNCC.</p>
+            <div class="features">
+                <div class="feature">
+                    <h3>Plataforma SaaS</h3>
+                    <p>Licenciamento anual por aluno. Acesso completo para professores e gestores.</p>
+                </div>
+                <div class="feature">
+                    <h3>Painel do Professor</h3>
+                    <p>Acompanhe o progresso da turma, relatórios de desempenho e planos de aula prontos.</p>
+                </div>
+                <div class="feature">
+                    <h3>Integração Curricular</h3>
+                    <p>Conteúdo alinhado à Base Nacional Comum Curricular — Matemática, Cidadania e Empreendedorismo.</p>
+                </div>
+            </div>
+            <a href="#contato" class="btn btn-primary">Agende uma demonstração gratuita</a>
+        </div>
+    </section>
+
+    <!-- Para Famílias -->
+    <section id="para-familias" class="section">
+        <div class="container">
+            <h2>Para Famílias</h2>
+            <p>Baixe a versão gratuita e acompanhe a evolução financeira do seu filho!</p>
+            <div class="planos">
+                <div class="plano">
+                    <h3>Gratuito</h3>
+                    <p>✔ Avatar personalizável<br>✔ Mesada virtual<br>✔ Lojas básicas<br>✔ Metas simples</p>
+                    <a href="#" class="btn btn-outline">Baixar Agora</a>
+                </div>
+                <div class="plano premium">
+                    <h3>Premium</h3>
+                    <p>✔ Tudo do plano gratuito<br>✔ Investimentos avançados<br>✔ Módulo empreendedorismo<br>✔ Portal dos pais<br>✔ Relatórios semanais</p>
+                    <p class="price">R$ 19,90/mês ou R$ 199/ano</p>
+                    <a href="#" class="btn btn-primary">Assinar Premium</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BNCC -->
+    <section id="bncc" class="section bg-light">
+        <div class="container bncc-content">
+            <div class="bncc-text">
+                <h2>100% Alinhado à BNCC</h2>
+                <p>Nossa plataforma foi desenvolvida por pedagogos e especialistas em finanças para atender às competências da Base Nacional Comum Curricular, especialmente nos eixos de Matemática, Vida Financeira e Projeto de Vida.</p>
+                <ul>
+                    <li>EF06MA01 – Resolver problemas envolvendo cálculos com números naturais.</li>
+                    <li>EF08GE07 – Compreender o papel do consumo consciente.</li>
+                    <li>EM13CHS101 – Analisar decisões econômicas no cotidiano.</li>
+                </ul>
+            </div>
+            <div class="bncc-image">
+                <img src="https://via.placeholder.com/400x300?text=BNCC+Alinhado" alt="Selo BNCC">
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section">
+        <div class="container">
+            <h2>O que dizem nossos usuários</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <p>“Minha turma nunca esteve tão engajada com matemática e finanças. A Jornada Financeira é um divisor de águas!”</p>
+                    <p><strong>— Prof. Carla, Escola São Paulo</strong></p>
+                </div>
+                <div class="testimonial">
+                    <p>“Meu filho aprendeu a poupar para comprar seu jogo favorito. Ele nem percebeu que estava aprendendo matemática!”</p>
+                    <p><strong>— Márcia, mãe do João, 10 anos</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Jornada Financeira</h3>
+                    <p>O jogo que prepara seu filho para a vida real.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#como-funciona">Como Funciona</a></li>
+                        <li><a href="#para-escolas">Para Escolas</a></li>
+                        <li><a href="#para-familias">Para Famílias</a></li>
+                        <li><a href="#bncc">BNCC</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p>📧 contato@jornadafinanceira.com.br</p>
+                    <p>📞 (11) 98765-4321</p>
+                    <div class="social">
+                        <a href="#">📱 Facebook</a> |
+                        <a href="#">📸 Instagram</a> |
+                        <a href="#">📺 YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jornada Financeira. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll para âncoras
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
